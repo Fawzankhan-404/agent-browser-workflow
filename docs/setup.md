@@ -2,6 +2,16 @@
 
 The skill is plain Markdown using the Agent Skills format. It works as guidance across compatible agents; it does not include browser credentials, a browser binary, or an MCP server.
 
+## Download the skill
+
+- [Download/open the standalone `SKILL.md`](https://raw.githubusercontent.com/Fawzankhan-404/agent-browser-workflow/main/skills/browser-efficient/SKILL.md)
+- [Download the complete repository as a ZIP](https://github.com/Fawzankhan-404/agent-browser-workflow/archive/refs/heads/main.zip)
+- In a clone of this repository, the installable skill is at `skills/browser-efficient/SKILL.md`.
+- For Antigravity/Codex project discovery, use `.agents/skills/browser-efficient/SKILL.md`.
+- The repository-level `AGENTS.md` links agents to the workspace skill.
+
+If your browser displays the raw Markdown instead of saving it, use **Save page as** or download the full ZIP above and copy the skill folder into your agent's skill directory.
+
 ## Install for Antigravity, Claude Code, and Codex
 
 From a terminal with Node.js/npm, install the skill to the global directories for all three agents:
