@@ -20,6 +20,10 @@ npx skills add Fawzankhan-404/agent-browser-workflow --skill browser-efficient -
 
 For project use, the included skill is at `.agents/skills/browser-efficient/SKILL.md`. The root [`AGENTS.md`](AGENTS.md) points coding agents to it. The canonical Agent Skill source remains under `skills/browser-efficient/`.
 
+## Related project
+
+[OpenPocket](https://fawzankhan-404.github.io/browser-everyday-toolkit/) is a separate local-first browser utility app. LeanBrowse is the agent workflow skill; it does not duplicate or contain OpenPocket's tools.
+
 ## The problem
 
 An agent can spend context and tool calls opening a browser, loading large tool schemas, repeatedly reading the same page, or capturing screenshots for tasks that only need a form label or status. That overhead can add up during coding, research, and repetitive web workflows. The effect on paid credits varies by provider and is rarely visible from browser output alone.
