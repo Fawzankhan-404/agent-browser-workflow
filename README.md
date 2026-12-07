@@ -6,6 +6,20 @@ LeanBrowse is a reusable [Agent Skill](https://agentskills.io/) for **Antigravit
 
 It is designed to complement Microsoft's Playwright CLI and Chromium. It does not fork Chromium, replace Playwright, or provide browser access by itself.
 
+## Download or install
+
+**Want the skill file directly?** It is [`skills/browser-efficient/SKILL.md`](skills/browser-efficient/SKILL.md).
+
+[⬇ Download the skill file](https://raw.githubusercontent.com/Fawzankhan-404/agent-browser-workflow/main/skills/browser-efficient/SKILL.md) · [⬇ Download the full project ZIP](https://github.com/Fawzankhan-404/agent-browser-workflow/archive/refs/heads/main.zip) · [Install and setup guide](docs/setup.md)
+
+Quick install for Antigravity, Claude Code, and Codex (requires Node.js/npm):
+
+```sh
+npx skills add Fawzankhan-404/agent-browser-workflow --skill browser-efficient --global --agent antigravity --agent claude-code --agent codex
+```
+
+For project use, the included skill is at `.agents/skills/browser-efficient/SKILL.md`. The root [`AGENTS.md`](AGENTS.md) points coding agents to it. The canonical Agent Skill source remains under `skills/browser-efficient/`.
+
 ## The problem
 
 An agent can spend context and tool calls opening a browser, loading large tool schemas, repeatedly reading the same page, or capturing screenshots for tasks that only need a form label or status. That overhead can add up during coding, research, and repetitive web workflows. The effect on paid credits varies by provider and is rarely visible from browser output alone.
@@ -76,6 +90,7 @@ See the [benchmark template](docs/benchmark-template.md). The helper rejects rec
 
 ```text
 .agents/skills/browser-efficient/SKILL.md  # Antigravity/Codex workspace discovery
+AGENTS.md                                 # repository-level agent entry point
 skills/browser-efficient/SKILL.md          # canonical installable Agent Skill
 scripts/compare_usage.py                   # compare normalized usage records
 docs/                                       # setup, research, and benchmark notes
